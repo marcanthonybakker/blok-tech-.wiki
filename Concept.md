@@ -27,3 +27,7 @@ Bumble
 * Wat is het: Een vrienden match en dating match app in de stijl van Tinder.
 * Wat is goed: Grote knoppen die duidelijk het verschil laten zien tussen de verschillende opties. Ook goede defaults voor formulieren, met het juiste toetsenbord erbij. Zodat verkeerde of foute input vermijd wordt.
 * Wat kan ik verbeteren: Voor de senioren doelgroep is het misschien handiger om een combinatie van iconen en korte namen te gebruiken voor de knoppen.
+
+**Wireframe**
+
+![Adobe_Scan_18_apr _2023_1](https://user-images.githubusercontent.com/118165939/232755071-d5a69e6d-f375-4c04-8eef-86844c1a9688.jpg)
