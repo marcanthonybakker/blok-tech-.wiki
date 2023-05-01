@@ -12,13 +12,17 @@ Teams zonder css             |  Youtube zonder javascript
 
 Een mooi voorbeeld van een progressive enhancement dat een beetje past met mijn opdracht is de website van [Praktijk Melbourne](https://www.praktijkmelbourne.nl/index.php/herhaalrecept). Hier haal ik altijd mijn medicijnen. Deze medicijnen bestel ik online door het invullen van een formulier. Wanneer je de CSS en JS uitschakelt werkt de site nog helemaal. Zelfs met alleen de HTML van de site is het erg gemakkelijk alle opties te navigeren en gebruiken. Het is niet een heel indrukwekkende site maar werkt wel helemaal zoals je verwacht, de 'Good defaults' helpen hier enorm mee.
 
-Praktijk melbourne met CSS en JS             |  Nu alleen HTML
+Praktijk melbourne met HTML, CSS en JS             |  Nu alleen HTML
 :-------------------------:|:-------------------------:
 ![Scherm­afbeelding 2023-05-01 om 14 48 32](https://user-images.githubusercontent.com/118165939/235453781-c15a7616-8464-439d-bcf4-25b6b3755100.png) |  ![Scherm­afbeelding 2023-05-01 om 14 38 18](https://user-images.githubusercontent.com/118165939/235453881-a96bfdc4-d295-43af-b4a8-ae40ad443387.png)
 
 ## Schetsen
 
+Voor mijn eigen progressive enhancement wil ik met CSS en JS de gebruiker laten weten wanneer hij wat verkeerds heeft ingevuld. Ik precies vertellen wat dat is met JS. Bijvoorbeeld "Deze datum is verlopen, kies een aankomende datum". Ik wil dat ook visueel laten zien met CSS. Toch moet het invullen van mijn formulier haalbaar zijn zonder CSS en JS. Dat zal ik ook gaan onderzoeken.
 
+Schets |
+:-------------------------:
+![Adobe_Scan_01_mei_2023_1_1](https://user-images.githubusercontent.com/118165939/235455699-0d03b6d8-068b-4b71-8c6a-2e43f2a8ea01.jpg)
 
 Bronnen:
 * https://teams.microsoft.com/
