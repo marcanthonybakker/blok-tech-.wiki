@@ -1,3 +1,5 @@
+# Job stories
+
 * De gebruiker wilt inloggen met de in de app. Zodat hij zijn persoonlijke profiel kan gebruiken voor de app.
 * De gebruiker wilt filteren op soort hobby-isten. Hij wilt dat hij ge-matched wordt met andere pianisten in zijn buurt.
 * De gebruiker wilt een friend request sturen naar een andere hobby-ist zodat hij deze later kan terug vinden in zijn vrienden lijst.
