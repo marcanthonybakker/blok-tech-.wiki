@@ -9,9 +9,11 @@ Ik gebruik nu VSCode, omdat aangeraden werd op mijn opleiding. Ook is volgens [S
 Zelf gebruik ik color thema: Dark High Contrast. Hoog contrast vindt ik handig om duidelijk het verschil te zien in de code. En dark mode vindt ik wat fijner voor mijn ogen dan een witte achtergrond. Vooral als je lang aan het coderen bent.
 
 ## Welke extensies vindt ik handig?
-Tot nu toe gebruik ik maar twee extensies. En ik denk dat ik dat ik voor nu nog niet meer nodig heb met de code die ik schrijf.
+Tot nu toe gebruik ik  extensies. En ik denk dat ik dat ik voor nu nog niet meer nodig heb met de code die ik schrijf. Deze extensies helpen mij de ervaring van coderen te verbeteren. Denk aan
 * Live server van Ritwick Dey, dit maakt een live versie van je website zodat je live aanpassingen aan je website kan zien en meteen kan aanpassen.
 * W3C Web Validator van Celian Rbiboulet, dit checkt of jouw html en css geschreven is zoals het W3C bedoelt heeft.
+* GitHub Copilot van Github, dit geeft automatisch suggesties naar hoe je code zou verder invullen, heel handig voor bijvoorbeeld functions.
+* Eslint
 
 ## Heb ik mijn settings.json aangepast in mijn code editor om features aan of uit te zetten?
 Tot zo ver ik zag, zag ik geen handige aanpassingen om in mijn editor te maken. Als ik dit zou doen dan zal ik waarschijnlijk onnodige problemen oplopen.
