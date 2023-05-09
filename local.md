@@ -1,6 +1,6 @@
 # Local dev environment
 
-Voor mijn eigen codeer omgeving laat ik zelf het liefst zo veel mogelijk 'vanilla'. Omdat mijn projecten nog relatief klein zijn, vindt ik dat  ik nog niet zo veel hulp tools nodig heb.
+Voor mijn eigen codeer omgeving laat ik zelf het liefst zo veel mogelijk 'vanilla'. Omdat mijn projecten nog relatief klein zijn, vindt ik dat  ik nog niet zo veel hulp tools nodig heb. En ik zal later wel uitvinden wat misschien makkelijker kan doormiddel van een instelling, extensie etc.
 
 ## Welke editor gebruik ik en waarom?
 Ik gebruik nu VSCode, omdat aangeraden werd op mijn opleiding. Ook is volgens [Stackoverflow](https://survey.stackoverflow.co/2022/#section-most-popular-technologies-integrated-development-environment) VSCode de meest populaire codeer software. Dus als ik problemen heb met de software is het makkelijk om online oplossingen te vinden van andere gebruikers die hetzelfde probleem hebben. Vroeger heb ik gewerkt met Adobe Dreamweaver, dat vond ik toen erg clunky en niet intuïtief. En als ik daar problemen mee had, dan kon ik het vaak ook niet vinden.
