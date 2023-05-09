@@ -13,13 +13,11 @@ Tot nu toe gebruik ik  extensies. En ik denk dat ik dat ik voor nu nog niet meer
 * Live server van Ritwick Dey, dit maakt een live versie van je website zodat je live aanpassingen aan je website kan zien en meteen kan aanpassen.
 * W3C Web Validator van Celian Rbiboulet, dit checkt of jouw html en css geschreven is zoals het W3C bedoelt heeft.
 * GitHub Copilot van Github, dit geeft automatisch suggesties naar hoe je code zou verder invullen, heel handig voor bijvoorbeeld functions.
-* Eslint
+* ESLint van Microsoft, zoekt syntax fouten in jouw code en duidt deze aan met een rood streepje onder de code.
+* Prettier van Prettier, is een code formatter die een consistente stijl laat toepassen op jouw code.
 
 ## Heb ik mijn settings.json aangepast in mijn code editor om features aan of uit te zetten?
 Tot zo ver ik zag, zag ik geen handige aanpassingen om in mijn editor te maken. Als ik dit zou doen dan zal ik waarschijnlijk onnodige problemen oplopen.
-
-## Heb ik custom dotfiles?
-Tot nu toe snap niet helemaal wat ik met dotfiles kan doen.
 
 ## Heb ik mijn CLI (shell) aanpassingen gebracht.
 * Wat betreft spaceship prompt. Deze toevoeging lijkt mij nog best ingewikkeld om te leren om het optimaal te gebruiken. En tot nu toe gebruik ik de CLI niet heel erg veel om het nodig .
