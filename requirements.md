@@ -8,6 +8,6 @@ Het gekozen concept: De gebruiker wilt een activiteit maken en doorsturen naar z
 * Beschrijving van activiteit schrijven.
 * Activiteit doorsturen naar vriend of vrienden.
 
-Mogelijke hulpmiddelen
-https://cmdmethods.nl/cards/stepping-stones/requirement-list
-https://en.wikipedia.org/wiki/MoSCoW_method
+## Mogelijke hulpmiddelen
+* https://cmdmethods.nl/cards/stepping-stones/requirement-list
+* https://en.wikipedia.org/wiki/MoSCoW_method
