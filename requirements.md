@@ -7,3 +7,6 @@ Het gekozen concept: De gebruiker wilt een activiteit maken en doorsturen naar z
 * Plaats, datum en tijd kiezen van activiteit.
 * Beschrijving van activiteit schrijven.
 * Activiteit doorsturen naar vriend of vrienden.
+
+* https://cmdmethods.nl/cards/stepping-stones/requirement-list
+* https://en.wikipedia.org/wiki/MoSCoW_method
