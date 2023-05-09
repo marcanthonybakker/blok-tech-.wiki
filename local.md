@@ -13,7 +13,7 @@ Tot nu toe gebruik ik  extensies. En ik denk dat ik dat ik voor nu nog niet meer
 * Live server van Ritwick Dey, dit maakt een live versie van je website zodat je live aanpassingen aan je website kan zien en meteen kan aanpassen.
 * W3C Web Validator van Celian Rbiboulet, dit checkt of jouw html en css geschreven is zoals het W3C bedoelt heeft.
 * GitHub Copilot van Github, dit geeft automatisch suggesties naar hoe je code zou verder invullen, heel handig voor bijvoorbeeld functions.
-* ESLint van Microsoft, zoekt syntax fouten in jouw code en duidt deze aan met een rood streepje onder de code.
+* quick-lint-js van quick-lint, zoekt syntax fouten in jouw code en duidt deze aan met een rood streepje onder de code.
 * Prettier van Prettier, is een code formatter die een consistente stijl laat toepassen op jouw code.
 
 ## Heb ik mijn settings.json aangepast in mijn code editor om features aan of uit te zetten?
