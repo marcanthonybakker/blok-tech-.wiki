@@ -1,9 +1,13 @@
 # Interface
 
-Create a wireframe (lo-fi/high-fi) to sketch out how your interface should look. If you want you can also apply design and styling and create a full blown visual interface but you don't want to spend too much time creating visual designs.
+## Wireflow
+![Adobe_Scan_18_apr _2023_1](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/4e6b7685-0e20-4911-a84f-65d542c640c7)
 
-You'll probably want to turn your screens into a wireflow to get a feel for the flow of the application and how a user navigates your features and parts of your application.
+## Web enhancement
+![Adobe_Scan_01_mei_2023_1_1](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/9c012630-f60f-4ac4-904d-ebe9a9b502d2)
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/workshop/sketching
-* https://cmdmethods.nl/cards/stepping-stones/design-specification
+## Hi Fi voorstel
+<img width="500" alt="Scherm­afbeelding 2023-05-10 om 08 24 26" src="https://github.com/marcanthonybakker/blok-tech-/assets/118165939/e34ad010-adb7-4bbb-bc00-3b3c0e4fcac7">
+
+## Bronnen
+* https://www.iconfinder.com/search?q=img&price=free
