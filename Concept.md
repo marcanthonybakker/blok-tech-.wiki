@@ -30,3 +30,7 @@ Bumble
 
 ## Conclusie
 In principe doen beide apps het invullen van formulieren wel prima. En voor een prototype zal het ook niet zo geavanceerd zijn. Omdat mijn doelgroep slechtere motorieke vaardigheden heeft, wil ik zo veel mogelijk scrollen en kleine knoppen vermijden. Maar sommige keuzes moeten wel gelimiteerd blijven, zoals de hobby keuzes die je kan invoeren, zodat de app simpel blijft. Visueel ziet Bumble er erg aantrekkelijk uit, maar voor de doelgroep is duidelijkheid wat belangrijker dan esthetiek.
+
+## Bronnen
+* Senior Match: Mature Dating - Apps on Google Play. (z.d.). play.google.com. Geraadpleegd op 17 april 2023, van https://play.google.com/store/apps/details?id=com.successfulmatch.seniormatchdating&hl=en_US&pli=1
+* Bumble - Daten & vrienden - Apps op Google Play. (z.d.). play.google.com. Geraadpleegd op 14 april 2023, van https://play.google.com/store/apps/details?id=com.bumble.app&hl=nl&gl=US
