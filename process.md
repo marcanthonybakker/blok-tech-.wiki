@@ -8,12 +8,12 @@
 ## Week 2
 * **Project** Een begin gemaakt aan de basis html en css van het project. Geoefend met het aanmaken van branches, pushen en mergen van data naar de repo via Github Desktop.
 * **Back End** Geprobeerd om template pages aan te maken, geen succes. Moet het volgende week inhalen en vragen stellen.
-* **Front end** 
+* **Front end** Al het huiswerk gedaan (voornamelijk onderzoek doen en noteren in de wiki)
 
 ## Week 3
 * **Project** Extensies en instellingen aangepast aan mijn CLI en Code Editor. 
-* **Back End** 
-* **Front end**
+* **Back End** Het is gelukt om met EJS template pages te maken. Tot zo ver heb ik de formulier pagina, 404 en bericht pagina. Allen moet ik nog researchen hoe ik data van de database kan pakken zodat ik die data kan displayen op het berichten pagina.
+* **Front end** Ik heb een css progressive enhancement gedaan. Het HTML formulier visueel overzichtelijk maken. Ook heb ik een JS progressive enhancement gemaakt. Je moet alle delen van het formulier aangetikt hebben voordat de send knop actief wordt. En je krijgt er een groene balk omheen zodat je ziet dat het aantikken belangrijk is.
 
 ## Week 4
 * **Project** 
