@@ -17,7 +17,17 @@ Wat wil ik van deze gids meenemen:
 * Use bold only to emphasize a title or key word(s)
 En meer.
 
+## Conclusie
+**Wat heb ik gezien**
+Ik heb gekeken naar online visualisatie tips voor senioren en naar feitelijke informatie over 
+
+**Wat heb ik gedaan**
+
+
+**Wat neem ik mee**
+
+
 ## Bronnen
-* https://www.comingofage.com/blog/design-your-website-for-seniors-and-boomers/
-* https://ouderenfonds.nl/app/uploads/2022/05/Belangrijkste-resultaten-Jaarverslag-2021-Nationaal-Ouderenfonds-1.pdf
-* https://ouderenfonds.nl/over-ons/
+* Gilmartin, J. (2019). How to Design Your Website for Seniors, Boomers and the 50+ Audience. Coming of Age. https://www.comingofage.com/blog/design-your-website-for-seniors-and-boomers/
+* Feiten en cijfers 2021. (z.d.). ouderenfonds.nl. Geraadpleegd op 24 april 2023, van https://ouderenfonds.nl/app/uploads/2022/05/Belangrijkste-resultaten-Jaarverslag-2021-Nationaal-Ouderenfonds-1.pdf
+* Over ons. (z.d.). ouderenfonds.nl. Geraadpleegd op 24 april 2023, van https://ouderenfonds.nl/over-ons/
