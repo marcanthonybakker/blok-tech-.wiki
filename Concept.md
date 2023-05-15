@@ -2,6 +2,8 @@
 
 ## Onderzoek
 
+Ik heb onderzoek gedaan naar websites die het zelfde soort 
+
 Senior Match Mature Dating             |  Senior Match Mature Dating
 :-------------------------:|:-------------------------:
 ![Screenshot_20230418_104838_SeniorMatch](https://user-images.githubusercontent.com/118165939/232751701-bb88f63f-2ac8-4e21-8189-ec15c2eb9459.jpg) |  ![Screenshot_20230418_104932_SeniorMatch](https://user-images.githubusercontent.com/118165939/232751723-a86d2021-a42f-4d6c-b119-9541f46a2ba6.jpg)
