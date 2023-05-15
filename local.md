@@ -24,5 +24,15 @@ Tot zo ver ik zag, zag ik geen handige aanpassingen om in mijn editor te maken. 
 * Wel heb ik de kleur en font aangepast. Van de basis wit naar een licht doorzichtig zwarte achtergrond en een grotere font. De zwarte achtergrond is fijner voor mijn ogen, net zoals bij mijn tekst editor. En ik vond de originele font grootte ook net wat te klein. Verder heb ik het niet aangepast, dat vindt ik net te overdreven voor een al enorm simpel interface.
 * En aliasing heb ik vermijd, ik vindt dat enorm overbodig en ook erg ingewikkeld. Voor de paar commands die ik maak in mijn CLI.
 
+## Conclusie
+**Wat heb ik gezien**
+
+
+**Wat heb ik gedaan**
+
+
+**Wat neem ik mee**
+
+
 ## Bronnen
-* [https://survey.stackoverflow.co/2022/#section-most-popular-technologies-integrated-development-environment](https://survey.stackoverflow.co/2022/#section-most-popular-technologies-integrated-development-environment)
+* Stack Overflow Developer Survey 2022. (z.d.). Stack Overflow. Geraadpleegd op 26 april 2023, van https://survey.stackoverflow.co/2022/#section-most-popular-technologies-integrated-development-environment
