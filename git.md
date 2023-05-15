@@ -22,3 +22,12 @@ Ik gebruik SSH via GitHub desktop. Dit is enorm handige en veel makkelijker. Maa
 
 ## Heb ik merge conflicts of andere problemen wanneer ik merge?
 Tot zo ver niet echt, maar merge conflicten gebeuren vaak in een team project.
+
+## Conclusie
+**Wat heb ik gezien**
+
+
+**Wat heb ik gedaan**
+
+
+**Wat neem ik mee**
