@@ -29,4 +29,4 @@ Bumble
 
 
 ## Conclusie
-In principe doen beide apps het invullen van formulieren wel prima. En voor een prototype zal het ook niet zo geavanceerd zijn. Omdat mijn doelgroep slechtere motorieke vaardigheden heeft, wil ik zo veel mogelijk scrollen en kleine knoppen vermijden. Maar sommige keuzes moeten wel gelimiteerd blijven, zoals de hobby keuzes die je kan invoeren, zodat de app simpel blijft.
+In principe doen beide apps het invullen van formulieren wel prima. En voor een prototype zal het ook niet zo geavanceerd zijn. Omdat mijn doelgroep slechtere motorieke vaardigheden heeft, wil ik zo veel mogelijk scrollen en kleine knoppen vermijden. Maar sommige keuzes moeten wel gelimiteerd blijven, zoals de hobby keuzes die je kan invoeren, zodat de app simpel blijft. Visueel ziet Bumble er erg aantrekkelijk uit, maar voor de doelgroep is duidelijkheid wat belangrijker dan esthetiek.
