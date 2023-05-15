@@ -24,7 +24,17 @@ Schets |
 :-------------------------:
 ![Adobe_Scan_01_mei_2023_1_1](https://user-images.githubusercontent.com/118165939/235455699-0d03b6d8-068b-4b71-8c6a-2e43f2a8ea01.jpg)
 
-Bronnen:
-* https://teams.microsoft.com/
-* https://www.youtube.com/
-* https://www.praktijkmelbourne.nl/index.php/herhaalrecept
+## Conclusie
+**Wat heb ik gezien**
+
+
+**Wat heb ik gedaan**
+
+
+**Wat neem ik mee**
+
+
+## Bronnen
+* Microsoft teams. (z.d.). MS teams. Geraadpleegd op 20 april 2023, van https://teams.microsoft.com/
+* YouTube. (z.d.). Geraadpleegd op 20 april 2023, van https://www.youtube.com/
+* User, S. (z.d.). Herhaalrecept. Geraadpleegd op 20 april 2023, van https://www.praktijkmelbourne.nl/index.php/herhaalrecept
