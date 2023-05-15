@@ -9,3 +9,12 @@ Omdat dat de templating taal is die mijn docent ook gebruikt. Dan als ik ergens 
 ## Handige features
 
 ## Extra features
+
+## Conclusie
+**Wat heb ik gezien**
+
+
+**Wat heb ik gedaan**
+
+
+**Wat neem ik mee**
