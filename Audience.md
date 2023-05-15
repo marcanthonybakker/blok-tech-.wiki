@@ -19,13 +19,13 @@ En meer.
 
 ## Conclusie
 **Wat heb ik gezien**
-Ik heb gekeken naar online visualisatie tips voor senioren en naar feitelijke informatie over 
+Ik heb gekeken naar online visualisatie tips voor senioren en naar feitelijke informatie over mijn doelgroep. Zoa
 
 **Wat heb ik gedaan**
-
+Na het ophalen van de informatie heb ik de wishes en challenges geformuleerd van de doelgroep. 
 
 **Wat neem ik mee**
-
+De bovenstaande aandachts punten zoals, gebruik alleen bold om een titel 
 
 ## Bronnen
 * Gilmartin, J. (2019). How to Design Your Website for Seniors, Boomers and the 50+ Audience. Coming of Age. https://www.comingofage.com/blog/design-your-website-for-seniors-and-boomers/
