@@ -1,4 +1,5 @@
-**Doelgroep** zelfstandig wonende senioren met hobby's die ze met andere leeftijdsgenoten willen delen.
+## Doelgroep 
+Zelfstandig wonende senioren met hobby's die ze met andere leeftijdsgenoten willen delen.
 
 ## Wat weet ik over deze mensen
 Bijna meer dan de helft van de ouderen voelt zich wel eens alleen. Dat is zo'n 590.000 mensen die dit voelen. Bron: https://ouderenfonds.nl/over-ons/
