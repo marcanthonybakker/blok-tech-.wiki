@@ -2,6 +2,8 @@
 
 Ik heb onderzoek gedaan naar websites die het zelfde soort functies en thema hebben voor mijn concept waar mijn functie uit bestaat. Ik heb dus Senior Match Mature Dating en Bumble bekeken en kort getest voor mijn concept onderzoek.
 
+## Senior Match Mature Dating & Bumble
+
 
 Senior Match Mature Dating             |  Senior Match Mature Dating
 :-------------------------:|:-------------------------:
