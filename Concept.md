@@ -1,8 +1,7 @@
-# Concept
-
 ## Onderzoek
 
 Ik heb onderzoek gedaan naar websites die het zelfde soort functies en thema hebben voor mijn concept waar mijn functie uit bestaat. Ik heb dus Senior Match Mature Dating en Bumble bekeken en kort getest voor mijn concept onderzoek.
+
 
 Senior Match Mature Dating             |  Senior Match Mature Dating
 :-------------------------:|:-------------------------:
@@ -25,3 +24,7 @@ Bumble
 **Wireframe**
 
 ![Adobe_Scan_18_apr _2023_1](https://user-images.githubusercontent.com/118165939/232755071-d5a69e6d-f375-4c04-8eef-86844c1a9688.jpg)
+
+
+## Conclusie
+In principe doen beide apps het invullen van formulieren wel prima. En voor een prototype zal het ook niet zo geavanceerd zijn. Omdat mijn doelgroep slechtere motorieke vaardigheden heeft, wil ik zo veel mogelijk scrollen en kleine knoppen vermijden. Maar sommige keuzes moeten wel gelimiteerd blijven, zoals de hobby keuzes die je kan invoeren, zodat de app simpel blijft.
