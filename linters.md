@@ -15,3 +15,55 @@ Mijn linters en formatters worden simpel weg gebruikt alleen in de code editor z
 
 ## Hoe heb ik de linters geconfigureerd en welke regels gebruik ik?
 Tot nu toe heb ik de linter software niet geconfigureerd.
+
+## Clean Code Javascript
+
+https://github.com/ryanmcdermott/clean-code-javascript
+
+## 1. Variables
+Don't add unneeded context
+If your class/object name tells you something, don't repeat that in your variable name.
+
+Hoe ik het eerst had
+
+```javascript
+const submitButton = document.querySelector('.form main div:last-of-type>input');
+
+const inputHobby = document.getElementById('hobby-select');
+const hobbySelector = document.querySelector('.form select');
+let hobbyAan = false;
+
+const inputPlaats = document.getElementById('plaats');
+const plaatsSelector = document.querySelector('.form input');
+let plaatsAan = false;
+
+const inputDatum = document.getElementById('datum');
+const datumSelector = document.querySelector('.form input[type=date]');
+let datumsAan = false;
+
+const inputBeschrijving = document.getElementById('beschrijving');
+const beschrijvingSelector = document.querySelector('.form main textarea');
+let beschrijvingAan = false;
+```
+
+Hoe het er nu staat
+
+
+## 2. Functions
+Functions should do one thing
+This is by far the most important rule in software engineering. When functions do more than one thing, they are harder to compose, test, and reason about. When you can isolate a function to just one action, it can be refactored easily and your code will read much cleaner. If you take nothing else away from this guide other than this, you'll be ahead of many developers.
+
+## 3. Error Handling
+Thrown errors are a good thing! They mean the runtime has successfully identified when something in your program has gone wrong and it's letting you know by stopping function execution on the current stack, killing the process (in Node), and notifying you in the console with a stack trace.
+
+Don't ignore caught errors
+Doing nothing with a caught error doesn't give you the ability to ever fix or react to said error. Logging the error to the console (console.log) isn't much better as often times it can get lost in a sea of things printed to the console. If you wrap any bit of code in a try/catch it means you think an error may occur there and therefore you should have a plan, or create a code path, for when it occurs.
+
+
+## 4. Formatting
+Use consistent capitalization
+JavaScript is untyped, so capitalization tells you a lot about your variables, functions, etc. These rules are subjective, so your team can choose whatever they want. The point is, no matter what you all choose, just be consistent.
+
+## 5. Comments
+Don't leave commented out code in your codebase
+Version control exists for a reason. Leave old code in your history.
