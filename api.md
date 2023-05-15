@@ -16,6 +16,16 @@ Voor mijn app heb ik onderzoek gedaan naar vaak voorkomende API's die ik van [MD
 
 ## (Als je het gebruikt?)Hoe werkt een third-party API, heb je authenticatie nodig om het te gebruiken
 
+## Conclusie
+**Wat heb ik gezien**
+
+
+**Wat heb ik gedaan**
+
+
+**Wat neem ik mee**
+
+
 ## Bronnen
-* [https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API](https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API)
-* [https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API)
+* Notifications API - Web APIs | MDN. (2023, 28 februari). Geraadpleegd op 11 mei 2023, van https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API
+* Geolocation API - Web APIs | MDN. (2023, 20 februari). Geraadpleegd op 11 mei 2023, van https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
