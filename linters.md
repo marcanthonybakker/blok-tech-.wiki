@@ -67,3 +67,16 @@ JavaScript is untyped, so capitalization tells you a lot about your variables, f
 ## 5. Comments
 Don't leave commented out code in your codebase
 Version control exists for a reason. Leave old code in your history.
+
+## Conclusie
+**Wat heb ik gezien**
+
+
+**Wat heb ik gedaan**
+
+
+**Wat neem ik mee**
+
+
+## Bronnen
+* Ryanmcdermott. (z.d.). GitHub - ryanmcdermott/clean-code-javascript: Clean Code concepts adapted for JavaScript. GitHub. Geraadpleegd op 15 mei 15AD, van https://github.com/ryanmcdermott/clean-code-javascript
