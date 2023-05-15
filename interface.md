@@ -7,6 +7,16 @@ Wireflow             |  Web enhancement
 ## Hi Fi voorstel
 <img width="500" alt="Scherm­afbeelding 2023-05-10 om 08 24 26" src="https://github.com/marcanthonybakker/blok-tech-/assets/118165939/e34ad010-adb7-4bbb-bc00-3b3c0e4fcac7">
 
+## Conclusie
+**Wat heb ik gezien**
+
+
+**Wat heb ik gedaan**
+
+
+**Wat neem ik mee**
+
+
 ## Bronnen
-* https://www.iconfinder.com/search?q=img&price=free
-* https://www.pexels.com/nl-nl/foto/man-werken-landbouw-boerderij-4894614/
+* Iconfinder. (z.d.). Free 7 img icons - Iconfinder. Iconfinder. Geraadpleegd op 24 april 2023, van https://www.iconfinder.com/search?q=img&price=free
+* Fring, G. (2020, 22 juli). Gratis stockfoto van akkerland, bejaarde man, boerderij, boerenbedrijf, cultiveren, fabrieken, geven om, gewas, groeien, groen, groente, kerel, landbouw, percelen, schoffel, tuin, tuinieren, weelderig, werken. Pexels. https://www.pexels.com/nl-nl/foto/man-werken-landbouw-boerderij-4894614/
