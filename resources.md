@@ -19,4 +19,5 @@
 * Eenzaamheid. (z.d.). De Staat van Volksgezondheid en Zorg. Geraadpleegd op 16 mei 2023, van https://www.staatvenz.nl/kerncijfers/eenzaamheid
 * Centraal Bureau voor de Statistiek. (2022, 28 september). Vooral jongeren emotioneel eenzaam in 2021. Centraal Bureau voor de Statistiek. Geraadpleegd op 16 mei 2023, van https://www.cbs.nl/nl-nl/nieuws/2022/39/vooral-jongeren-emotioneel-eenzaam-in-2021
 * Adobe color. (z.d.). color.adobe.com. Geraadpleegd op 24 april 2023, van https://color.adobe.com/
+* Google Fonts. (z.d.). Google Fonts. Geraadpleegd op 24 april 2023, van https://fonts.google.com/
 
