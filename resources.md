@@ -2,4 +2,18 @@
 
 * Senior Match: Mature Dating - Apps on Google Play. (z.d.). play.google.com. Geraadpleegd op 17 april 2023, van https://play.google.com/store/apps/details?id=com.successfulmatch.seniormatchdating&hl=en_US&pli=1
 * Bumble - Daten & vrienden - Apps op Google Play. (z.d.). play.google.com. Geraadpleegd op 14 april 2023, van https://play.google.com/store/apps/details?id=com.bumble.app&hl=nl&gl=US
+* Gilmartin, J. (2019). How to Design Your Website for Seniors, Boomers and the 50+ Audience. Coming of Age. https://www.comingofage.com/blog/design-your-website-for-seniors-and-boomers/
+* Feiten en cijfers 2021. (z.d.). ouderenfonds.nl. Geraadpleegd op 24 april 2023, van https://ouderenfonds.nl/app/uploads/2022/05/Belangrijkste-resultaten-Jaarverslag-2021-Nationaal-Ouderenfonds-1.pdf
+* Over ons. (z.d.). ouderenfonds.nl. Geraadpleegd op 24 april 2023, van https://ouderenfonds.nl/over-ons/
+* Wikipedia contributors. (2022). MoSCoW method. Wikipedia. https://en.wikipedia.org/wiki/MoSCoW_method
+* Behance. (z.d.). Geraadpleegd op 24 april 2023, van https://www.behance.net/search/projects?tracking_source=typeahead_search_direct
+* Iconfinder. (z.d.). Free 7 img icons - Iconfinder. Iconfinder. Geraadpleegd op 24 april 2023, van https://www.iconfinder.com/search?q=img&price=free
+* Fring, G. (2020, 22 juli). Gratis stockfoto van akkerland, bejaarde man, boerderij, boerenbedrijf, cultiveren, fabrieken, geven om, gewas, groeien, groen, groente, kerel, landbouw, percelen, schoffel, tuin, tuinieren, weelderig, werken. Pexels. https://www.pexels.com/nl-nl/foto/man-werken-landbouw-boerderij-4894614/
+* Stack Overflow Developer Survey 2022. (z.d.). Stack Overflow. Geraadpleegd op 26 april 2023, van https://survey.stackoverflow.co/2022/#section-most-popular-technologies-integrated-development-environment
+* Ryanmcdermott. (z.d.). GitHub - ryanmcdermott/clean-code-javascript: Clean Code concepts adapted for JavaScript. GitHub. Geraadpleegd op 15 mei 15AD, van https://github.com/ryanmcdermott/clean-code-javascript
+* Microsoft teams. (z.d.). MS teams. Geraadpleegd op 20 april 2023, van https://teams.microsoft.com/
+* YouTube. (z.d.). Geraadpleegd op 20 april 2023, van https://www.youtube.com/
+* User, S. (z.d.). Herhaalrecept. Geraadpleegd op 20 april 2023, van https://www.praktijkmelbourne.nl/index.php/herhaalrecept
+* Notifications API - Web APIs | MDN. (2023, 28 februari). Geraadpleegd op 11 mei 2023, van https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API
+* Geolocation API - Web APIs | MDN. (2023, 20 februari). Geraadpleegd op 11 mei 2023, van https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
 
