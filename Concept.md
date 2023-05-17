@@ -28,7 +28,7 @@ Het eerste wat mij opvalt, is de progressie bar boven aan het formulier. Als mij
 
 ## Wireframe versie 1
 
-Het eerste wireframe idee was om meerdere schermen per keuze neer te gebruiken voor het invullen van het formulier. Maar na het onderzoek leek mij dat toch niet zo handig. Op wiki pagina [Interface](./interface) staat mijn definitieve wireframe.
+Het eerste wireframe idee was om meerdere schermen per keuze neer te gebruiken voor het invullen van het formulier. Maar na het onderzoek leek mij dat toch niet zo handig voor de gebruiker en leek het mij te moeilijk om te coderen. Op wiki pagina [Interface](./interface) staat mijn definitieve wireframe.
 
 ![Adobe_Scan_18_apr _2023_1](https://user-images.githubusercontent.com/118165939/232755071-d5a69e6d-f375-4c04-8eef-86844c1a9688.jpg)
  
