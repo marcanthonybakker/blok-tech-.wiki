@@ -13,14 +13,14 @@ Hi Fi concept             |  Html + Css prototype
 :-------------------------:|:-------------------------:
 <img alt="Scherm­afbeelding 2023-05-10 om 08 24 26" src="https://github.com/marcanthonybakker/blok-tech-/assets/118165939/e34ad010-adb7-4bbb-bc00-3b3c0e4fcac7"> | ![Scherm­afbeelding 2023-05-17 om 12 16 16](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/1d9ceade-6a33-4be8-a797-aab30771405b)
 
-De Hi Fi ontwerpen zijn natuurlijk beïnvloed door het design en styling onderzoek dat ik gedaan heb. De Hi Fi vertaling naar HTML en CSS was erg simpel, alleen was het even uitvogelen welke HTML tags ik voor ieder datatype moest kiezen. Ik heb er wel uiteindelijk gekozen om de foto toevoeg function, die je op het Hi Fi concept nog ziet, voor het begin nog even weg te halen. Want ik vindt dat nog erg moeilijk om uit te werken met front end en back end code.
+De Hi Fi ontwerpen zijn natuurlijk beïnvloed door het design en styling onderzoek dat ik gedaan heb. De Hi Fi vertaling naar HTML en CSS was erg simpel, alleen was het even uitvogelen welke HTML tags ik voor ieder datatype moest kiezen. Ik heb er wel uiteindelijk gekozen om de foto toevoeg function, die je op het Hi Fi concept nog ziet, voor het begin nog even weg te halen. Want ik vind dat nog erg moeilijk om uit te werken met front end en back end code.
 
 ## Conclusie
 **Wat heb ik gezien**
 Ik heb naar meerdere mogelijkheden gekeken naar de visualisatie en user experience van mijn interface ontwerp.
 
 **Wat heb ik gedaan**
-Ik heb iteraties gedaan op het interface design. Deze iteraties waren nodig vanwege gebrek aan tijd, kennis na meer ervaring gedaan te hebben met dit blok. Verder heb ik de designs uitgewerkt in HTML.
+Ik heb iteraties gedaan op het interfacedesign. Deze iteraties waren nodig vanwege gebrek aan tijd, kennis na meer ervaring gedaan te hebben met dit blok. Verder heb ik de designs uitgewerkt in HTML.
 
 **Wat neem ik mee**
 Door iteraties gedaan te hebben voor en na het coderen, heb ik betere keuzes gemaakt wat betreft tot het bouwen van de feature. Ik weet nu dat het toepassen van een afbeelding functie nog best een uitdaging kan zijn. Dus ik bewaar dat als ik tijd over heb.
