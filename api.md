@@ -29,3 +29,4 @@ Voor mijn app heb ik onderzoek gedaan naar vaak voorkomende API's die ik van [MD
 ## Bronnen
 * Notifications API - Web APIs | MDN. (2023, 28 februari). Geraadpleegd op 11 mei 2023, van https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API
 * Geolocation API - Web APIs | MDN. (2023, 20 februari). Geraadpleegd op 11 mei 2023, van https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
+* Place Autocomplete  |  Places API  |  Google for Developers. (z.d.). Google for Developers. Geraadpleegd op 18 mei 18AD, van https://developers.google.com/maps/documentation/places/web-service/autocomplete
