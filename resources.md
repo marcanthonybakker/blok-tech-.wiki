@@ -22,3 +22,4 @@
 * Google Fonts. (z.d.). Google Fonts. Geraadpleegd op 24 april 2023, van https://fonts.google.com/
 * Extended Syntax | Markdown Guide. (z.d.). Geraadpleegd op 16 mei 2023, van https://www.markdownguide.org/extended-syntax/
 * Stanton, L. (2023). How to Open Settings.json in VS Code. Alphr. https://www.alphr.com/vs-code-how-to-open-settings-json/
+* EJS -- Embedded JavaScript templates. (z.d.). Geraadpleegd op 12 mei 2023, van https://ejs.co/
