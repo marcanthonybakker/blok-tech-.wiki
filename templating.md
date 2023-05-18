@@ -1,5 +1,5 @@
 ## Templating onderzoek
-Ik heb gekeken naar EJS en PUG. Van beide vindt ik hun Getting started pagina erg overweldigend. Ja, er zit verschil tussen deze manieren van templating, maar met beide kost het even om te begrijpen. In principe komt het toch op het zelfde neer. Maar wat kan je met een EJS? Je kan dynamisch gegevens weergeven, bijvoorbeeld van een database of andere delen van jouw template weergeven. Deze templates zijn voor meerendeel gebaseerd op HTML samen met EJS specifieke tags. En dat ziet er zo uit:
+Ik heb gekeken naar EJS en PUG. Van beide vind ik hun Getting started pagina erg overweldigend. Ja, er zit verschil tussen deze manieren van templating, maar met beide kost het even om te begrijpen. In principe komt het toch op hetzelfde neer. Maar wat kan je met een EJS? Je kan dynamisch gegevens weergeven, bijvoorbeeld van een database of andere delen van jouw template weergeven. Deze templates zijn voor meerendeel gebaseerd op HTML samen met EJS specifieke tags. En dat ziet er zo uit:
 
 ```javascript
 <head>
