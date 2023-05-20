@@ -153,4 +153,4 @@ Ik heb terug gekeken naar mijn code en kritisch gekeken naar wat er precies staa
 Ik heb twee progressive enhancements gemaakt. De eerste die de submit button pas laat zien nadat de gebruiker met alle form tags interactie heeft gehad heeft. Deze is handig omdat de site ook zonder CSS en JS de gebruiker blokkeert met het versturen van de form als hij niet helemaal ingevuld is. De tweede progressive enhancement werkt met API's en die werkt niet meer als de JS niet werkt.
 
 **Wat neem ik mee**
-Ik vindt het alleen nog te moeilijk om ervoor te zorgen dat de site kan checken of de data die je ingevuld hebt ook echt klopt bij de vorm. Als ik meer tijd had dan zou ik dat implementeren, maar voor nu ben ik tevreden.
+Ik vind het alleen nog te moeilijk om ervoor te zorgen dat de site kan checken of de data die je ingevuld hebt ook echt klopt bij de vorm. Als ik meer tijd had dan zou ik dat implementeren, maar voor nu ben ik tevreden.
