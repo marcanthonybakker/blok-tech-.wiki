@@ -1,22 +1,156 @@
 ## Client-side Component
+Ik heb twee progressieve enhancements die JS gebruiken. De eerst zorgt ervoor dat je pas de submit button ziet wanneer je alle form velden hebt gefocust. Met het focussen van de form velden krijg je een groene lijn rondom het veld. Dit laat de gebruiker herinneren om alle velden in te vullen. Dat is handig vanwege het feit dat de doelgroep, senioren vergeetachtig kan zijn. Met de html tag toevoeging required zorg ik ervoor het formulier ook niet verstuurd wordt voordat alles is ingevuld. 
 
-Explain how your client-side progressive enhancement works. 
+Form niet ingevuld zonder submit button             |  Form submit zichtbaar maar niet compleet ingevuld
+:-------------------------:|:-------------------------:
+![Scherm­afbeelding 2023-05-20 om 11 00 59](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/47a2575a-1d09-4556-be97-24aa1509bcc5) |  ![Scherm­afbeelding 2023-05-20 om 10 34 22](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/5c59b3a0-96a0-43c0-be12-938e51d018ac)
 
-* What client-side JavaScript are you using? Explain your code.
-* What features of ES6 are you using? 
-* What did you enhance with CSS?
-* What is the fallback when JavaScript is not being used?
-* How is browser support? Does the feature work in all browsers?
+De tweede progressieve enhancement die JS gebruikt is het automatisch invullen van jouw locatie met de "Gebruik huidige locatie" knop onder de plaats form. Dat doe ik met het browser Geolocation API en Reverse geocoding API van Geoapify, waar ik in het API research wiki page extensief over gehad heb. Deze functie is handig omdat ik mij zo kan voorstellen dat de gebruiker vaak zijn of haar eigen huis als locatie wil gebruiken om af te spreken.
+
+## Welke client-side JavaScript gebruik je? Leg je code uit.
+Voor de hide submit button code maak ik veel gebruik van const, om html tags van het dom aan te roepen. Let omdat de data moet veranderbaar moet zijn, zoals van false naar true veranderen. Ook gebruik ik .addEventlistener focus. Omdat ik wil dat de gebruiker naast klikken, ook zijn toetsenbord kan gebruiken om de progressive enhancement af te laten gaan. Dat kan handig zijn voor senioren waarvan gewrichten niet zo goed meer werken. Verder maak ik ook gebruik van .classList.add om CSS classes toe te voegen zodat de randen van de form tags toegevoegd worden. Tot slot maak ik gebruik van .classList.remove om de submit button weg te halen. De eerste versie van de code ziet er zo uit.
+
+```javascript
+// Dom elementen selecteren
+const submitButton = document.querySelector(".form main div:last-of-type>input");
+
+const inputHobby = document.getElementById("hobby-select");
+const hobbySelector = document.querySelector(".form select");
+let hobbyAan = false;
+
+const inputPlaats = document.getElementById("plaats");
+const plaatsSelector = document.querySelector(".form input");
+let plaatsAan = false;
+
+const inputDatum = document.getElementById("datum");
+const datumSelector = document.querySelector(".form input[type=date]");
+let datumsAan = false;
+
+const inputBeschrijving = document.getElementById("beschrijving");
+const beschrijvingSelector = document.querySelector(".form main textarea");
+let beschrijvingAan = false;
+
+
+// De submit button wordt uitgezet als er nog geen input is
+if (
+  hobbyAan == false &&
+  plaatsAan == false &&
+  datumsAan == false &&
+  beschrijvingAan == false
+) {
+  console.log("submit uit");
+  submitButton.classList.add("uit");
+}
+
+// De submit button wordt aangezet als alle input zijn tenminste 1 keertje zijn aangeklikt/gefocusd
+function checkSubmitButton() {
+  if (hobbyAan && plaatsAan && datumsAan && beschrijvingAan) {
+    console.log("submit aan");
+    submitButton.classList.remove("uit");
+  }
+}
+
+inputHobby.addEventListener("focus", () => {
+  console.log("hobby gefocust");
+  hobbySelector.classList.add("ingevuld");
+  hobbyAan = true;
+  checkSubmitButton();
+});
+
+inputPlaats.addEventListener("focus", () => {
+  console.log("plaats gefocust");
+  plaatsSelector.classList.add("ingevuld");
+  plaatsAan = true;
+  checkSubmitButton();
+});
+
+inputDatum.addEventListener("focus", () => {
+  console.log("datum gefocust");
+  datumSelector.classList.add("ingevuld");
+  datumsAan = true;
+  checkSubmitButton();
+});
+
+inputBeschrijving.addEventListener("focus", () => {
+  console.log("beschrijving gefocust");
+  beschrijvingSelector.classList.add("ingevuld");
+  beschrijvingAan = true;
+  checkSubmitButton();
+});
+```
+
+Wat betreft het gebruik huidig locatie knop dat werkt met API's, daar heb ik al grondig over verteld in het API research wiki page. Maar nog even de belangrijke stukjes code in het kort. 
+* .getCurrentPosition, gebruik jouw browser API om latitide en longitude op te halen.
+* fetch(reverseGeocodingUrl), gebruikt de Reverse geocoding API van Geoapify met door de URL op te halen via de const met de parameter.
+* response.json, maakt een JSON-response van het Reverse geocoding API HTTP-verzoek./
+De eerste versie van de code ziet er zo uit.
+
+// Code voor geolocation API en reverse geocoding van Geoapify
+const apiKey = '15a0ff507ba54cdeaa2699add37a5999';
+const resultElement = document.getElementById('plaats');
+const getLocationBtn = document.getElementById('getLocationBtn');
+
+```javascript
+function getLocation() {
+  if (navigator.geolocation) {
+    navigator.geolocation.getCurrentPosition(onSuccess, onError);
+  } else {
+    resultElement.value = 'Geolocation is niet beschikbaar voor uw browser.';
+  }
+}
+
+// Reverse geocoding van Geoapify
+function onSuccess(position) {
+  const latitude = position.coords.latitude;
+  const longitude = position.coords.longitude;
+
+  const reverseGeocodingUrl = `https://api.geoapify.com/v1/geocode/reverse?lat=${latitude}&lon=${longitude}&apiKey=${apiKey}`;
+
+  fetch(reverseGeocodingUrl)
+    .then(response => response.json())
+    .then(data => {
+      const address = data.features[0].properties.formatted;
+      resultElement.value = address;
+    })
+    .catch(error => {
+      console.log('Error getting reverse geocoding data:', error);
+      resultElement.value = 'Kon het adres niet vinden. Er is een fout opgetreden.';
+    });
+}
+
+// Error handling voor geolocation
+function onError(error) {
+  resultElement.value = 'Error opgelopen met het opladen van uw locatie: ' + error.message;
+}
+```
+
+## Welke functies van ES6 gebruik je?
+
+* Arrow functions
+* Let en const variabelen
+* Template literals
+* Object destructuring
+* Array methoden
+
+## Wat heb je verbeterd met CSS?
+Verbetering van typografie en opmaak. De grote font kan enorm helpen met de doelgroep voor de leesbaarheid van de feature. 
+
+## Wat is het alternatief wanneer JavaScript niet wordt gebruikt?
+De manier hoe ik de HTML geschreven heb, zorgt ervoor dat het er overzichtelijk eruit ziet. En door de HTML tag toevoeging required, zorgt ervoor dat je het formulier niet kan versturen voordat je alle form tags hebt ingevuld. Maar de gebruik huidige locatie knop werkt natuurlijk niet zonder javascript.
+
+## Hoe is de browserondersteuning? Werkt de functie in alle browsers?
+Tot zo ver heb de de site op de volgende browser geprobeerd. Je moet alleen op jouw computer locatie aanzetten. En misschien ook per browser.
+* Chrome, werkt
+* Safari, werkt
+* Firefox, werkt
+* Opera, werkt
 
 ## Conclusie
 **Wat heb ik gezien**
-
+Ik heb terug gekeken naar mijn code en kritisch gekeken naar wat er precies staat en hoe het werkt.
 
 **Wat heb ik gedaan**
-
+Ik heb twee progressive enhancements gemaakt. De eerste die de submit button pas laat zien nadat de gebruiker met alle form tags interactie heeft gehad heeft. Deze is handig omdat de site ook zonder CSS en JS de gebruiker blokkeert met het versturen van de form als hij niet helemaal ingevuld is. De tweede progressive enhancement werkt met API's en die werkt niet meer als de JS niet werkt.
 
 **Wat neem ik mee**
-
-
-## Bronnen
-*
+Ik vindt het alleen nog te moeilijk om ervoor te zorgen dat de site kan checken of de data die je ingevuld hebt ook echt klopt bij de vorm. Als ik meer tijd had dan zou ik dat implementeren, maar voor nu ben ik tevreden.
