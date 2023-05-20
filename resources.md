@@ -25,3 +25,4 @@
 * EJS -- Embedded JavaScript templates. (z.d.). Geraadpleegd op 12 mei 2023, van https://ejs.co/
 * Place Autocomplete  |  Places API  |  Google for Developers. (z.d.). Google for Developers. Geraadpleegd op 18 mei 18AD, van https://developers.google.com/maps/documentation/places/web-service/autocomplete
 * Geoapify GmbH. (2022, 22 december). Maps, APIs and components | Geoapify Location Platform. Geoapify. https://www.geoapify.com/
+* Reverse Geocoding  |  Maps JavaScript API  |  Google for Developers. (z.d.). Google for Developers. Geraadpleegd op 19 mei 2023, van https://developers.google.com/maps/documentation/javascript/examples/geocoding-reverse
