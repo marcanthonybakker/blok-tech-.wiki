@@ -23,7 +23,7 @@ Tot nu toe heb ik de linter software niet geconfigureerd. Maar dat zal enorm han
 
 ## Clean Code Javascript
 
-https://github.com/ryanmcdermott/clean-code-javascript
+[ryanmcdermott](https://github.com/ryanmcdermott/clean-code-javascript/commits?author=ryanmcdermott) op GitHub heeft meerdere regels om schone code te schrijven voor javascript. Daar heb ik even naar gekeken en een paar van deze regels toegepast op mijn eigen code.
 
 ### 1. Variables
 **We zullen meer code lezen dan we ooit zullen schrijven. Het is belangrijk dat de code die we schrijven leesbaar en doorzoekbaar is. Door geen namen te geven aan variabelen die belangrijk zijn voor het begrijpen van ons programma, benadelen we onze lezers. Maak je namen doorzoekbaar.**
