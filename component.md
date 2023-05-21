@@ -133,7 +133,11 @@ function onError(error) {
 * Array methoden
 
 ## Wat heb je verbeterd met CSS?
-Verbetering van typografie en opmaak. De grote font kan enorm helpen met de doelgroep voor de leesbaarheid van de feature. 
+**Flex box** Ik zet delen van de site onder elkaar om beter leesbaar te worden met Flexbox. Bijvoorbeeld  "1. Plaats:" staat nu boven "Jouw adres" staan onder elkaar in plaats van naast elkaar. Dat helpt geeft een beter lees overzicht van alle form delen.
+
+**Typografie en opmaak** Ik heb het font groter gemaakt zodat de senioren doelgroep de site makkelijker kan lezen. Ook de algemene opmaak helpt de gebruiker de site gebruiken. Denk bijvoorbeeld aan kleur contrast. Ook heb ik net genoeg afstand aan alle form delen gegeven om een beter overzicht te houden van het gehele invul form.
+
+**CSS animatie** Als je over de titel of op de form invoer elementen heen hovert dan krijg je een ander kleurtje. Dat geeft aan de gebruiker aan dat, dat element belangrijk is. Zodat zij niet vergeten om dat in te voeren.
 
 ## Wat is het alternatief wanneer JavaScript niet wordt gebruikt?
 De manier hoe ik de HTML geschreven heb, zorgt ervoor dat het er overzichtelijk eruit ziet. En door de HTML tag toevoeging required, zorgt ervoor dat je het formulier niet kan versturen voordat je alle form tags hebt ingevuld. Maar de gebruik huidige locatie knop werkt natuurlijk niet zonder javascript.
