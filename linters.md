@@ -26,52 +26,93 @@ Tot nu toe heb ik de linter software niet geconfigureerd. Maar dat zal enorm han
 https://github.com/ryanmcdermott/clean-code-javascript
 
 ### 1. Variables
-Don't add unneeded context
-If your class/object name tells you something, don't repeat that in your variable name.
+**We zullen meer code lezen dan we ooit zullen schrijven. Het is belangrijk dat de code die we schrijven leesbaar en doorzoekbaar is. Door geen namen te geven aan variabelen die belangrijk zijn voor het begrijpen van ons programma, benadelen we onze lezers. Maak je namen doorzoekbaar.**
 
-Hoe ik het eerst had
+Ik heb geprobeerd met het benamen van mijn variabele om ze zo duidelijk mogelijk te maken. Bij dit voorbeeld zijn er meerdere variabele die ongeveer dezelfde dingen moeten doen. Dus heb ik regelmaat gehouden door ze allemaal te eindigen met Input, Selector, Aan.
 
 ```javascript
-const submitButton = document.querySelector('.form main div:last-of-type>input');
-
-const inputHobby = document.getElementById('hobby-select');
-const hobbySelector = document.querySelector('.form select');
+const hobbyInput = document.getElementById("hobby-select");
+const hobbySelector = document.querySelector(".form select");
 let hobbyAan = false;
 
-const inputPlaats = document.getElementById('plaats');
-const plaatsSelector = document.querySelector('.form input');
+const plaatsInput = document.getElementById("plaats");
+const plaatsSelector = document.querySelector(".form input");
 let plaatsAan = false;
 
-const inputDatum = document.getElementById('datum');
-const datumSelector = document.querySelector('.form input[type=date]');
+const datumInput = document.getElementById("datum");
+const datumSelector = document.querySelector(".form input[type=date]");
 let datumsAan = false;
 
-const inputBeschrijving = document.getElementById('beschrijving');
-const beschrijvingSelector = document.querySelector('.form main textarea');
+const beschrijvingInput = document.getElementById("beschrijving");
+const beschrijvingSelector = document.querySelector(".form main textarea");
 let beschrijvingAan = false;
 ```
 
-Hoe het er nu staat
-
-
 ### 2. Functions
-Functions should do one thing
-This is by far the most important rule in software engineering. When functions do more than one thing, they are harder to compose, test, and reason about. When you can isolate a function to just one action, it can be refactored easily and your code will read much cleaner. If you take nothing else away from this guide other than this, you'll be ahead of many developers.
+**Functies moeten één ding doen
+Dit is veruit de belangrijkste regel in software engineering. Wanneer functies meer dan één ding doen, zijn ze moeilijker samen te stellen, te testen en te begrijpen. Wanneer je een functie kunt isoleren tot slechts één actie, kan deze gemakkelijk worden aangepast en wordt je code veel duidelijker leesbaar. Als je niets anders uit deze handleiding haalt dan dit, loop je voor op veel ontwikkelaars.**
+
+Dit principe heb ik zo goed mogelijk toegepast. Al mijn functions doen in principe 1 ding. Mijn langste function heeft wel een paar variabelen die hij aanmaakt. Maar voor de rest doet het alleen maar 1 fetch. Deze ziet er zo uit.
+
+```javascript
+function onSuccess(position) {
+  const latitude = position.coords.latitude;
+  const longitude = position.coords.longitude;
+
+  const reverseGeocodingUrl = `https://api.geoapify.com/v1/geocode/reverse?lat=${latitude}&lon=${longitude}&apiKey=${apiKey}`;
+
+  fetch(reverseGeocodingUrl)
+    .then((response) => response.json())
+    .then((data) => {
+      const address = data.features[0].properties.formatted;
+      resultElement.value = address;
+    })
+    .catch((error) => {
+      console.log("Error getting reverse geocoding data:", error);
+      resultElement.value =
+        "Kon het adres niet vinden. Er is een fout opgetreden.";
+    });
+}
+```
 
 ### 3. Error Handling
-Thrown errors are a good thing! They mean the runtime has successfully identified when something in your program has gone wrong and it's letting you know by stopping function execution on the current stack, killing the process (in Node), and notifying you in the console with a stack trace.
+**Gegooide fouten zijn een goede zaak! Ze betekenen dat de runtime succesvol heeft geïdentificeerd dat er iets mis is gegaan in je programma en het laat je dit weten door de uitvoering van de functie op de huidige stack te stoppen, het proces te beëindigen (in Node) en je op de console te informeren met een stack trace.**
 
-Don't ignore caught errors
-Doing nothing with a caught error doesn't give you the ability to ever fix or react to said error. Logging the error to the console (console.log) isn't much better as often times it can get lost in a sea of things printed to the console. If you wrap any bit of code in a try/catch it means you think an error may occur there and therefore you should have a plan, or create a code path, for when it occurs.
+In de code hierboven. Heb ik in de fetch een .catch((error) voor wanneer er geen adres gevonden wordt. Met een console.log van een fout en een  foutmelding die je in de browser ook kan zien. Deze is voor als de Reverse geocoding van Geoapify niet de data kan ophalen.
 
+![Scherm­afbeelding 2023-05-21 om 12 56 10](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/45f829b2-01e8-4cbc-87cd-821cc8fdb65c)
+
+Maar ik heb ook een message in de browser en console.log voor wanneer het Browser geolocation API niet jouw latitude en longitude kan vinden
+
+```javascript
+// Error handling voor geolocation
+function onError(error) {
+  resultElement.value =
+    "Error opgelopen met het opladen van uw locatie: " + error.message;
+}
+```
+
+![Scherm­afbeelding 2023-05-21 om 13 00 20](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/15b92ac3-11e2-4d98-a199-e227aa245c33)
 
 ### 4. Formatting
-Use consistent capitalization
-JavaScript is untyped, so capitalization tells you a lot about your variables, functions, etc. These rules are subjective, so your team can choose whatever they want. The point is, no matter what you all choose, just be consistent.
+**JavaScript is ongetypeerd, dus hoofdletters geven veel informatie over je variabelen, functies, enz. Deze regels zijn subjectief, dus je team kan kiezen wat ze willen. Het belangrijkste is dat je, wat je ook kiest, consistent bent.**
+
+Ik ben gewend aan camelCasing waarvan de het eerste woord van jouw function, variabele etc, begint met onderkast en elk daarop volgende woord wel begint met een hoofdletter. Dus bijvoorbeeld Api + Key wordt dan:
+
+```javascript
+const apiKey = "15a0ff507ba54cdeaa2699add37a5999";
+```
+
+Voor de rest gebruik ik de extensie Prettier voor alle overige stijl regels binnen de code zelf. Dat is lekker simpel door af en toe alle code te formatten in de code editor.
+
 
 ### 5. Comments
-Don't leave commented out code in your codebase
-Version control exists for a reason. Leave old code in your history.
+**Laat geen uitgecommentarieerde code achter in je codebase
+Versiebeheer bestaat niet voor niets. Laat oude code in je geschiedenis staan.**
+
+Ik had bijvoorbeeld eerst het idee om ook een voeg afbeelding toe functie toe te passen in mijn form, maar ik heb later vanwege tijdsnood besloten om dat toch niet te doen. Maar ik liet die code toch even als commentaar staan voor het geval dat ik het nog wel wil gebruiken. Nu is dat weg en kan ik dat op ieder moment terug kijken in mijn geschiedenis van de repository
+
+![Scherm­afbeelding 2023-05-21 om 10 42 32](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/f06cc0b5-7164-4e6b-8630-35b425b75666)
 
 ## Conclusie
 **Wat heb ik gezien**
