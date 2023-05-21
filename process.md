@@ -16,9 +16,9 @@
 * **Front end** Ik heb een css progressive enhancement gedaan. Het HTML formulier visueel overzichtelijk maken. Ook heb ik een JS progressive enhancement gemaakt. Je moet alle delen van het formulier aangetikt hebben voordat de send knop actief wordt. En je krijgt er een groene balk omheen zodat je ziet dat het aantikken belangrijk is.
 
 ## Week 4
-* **Project** 
-* **Back End** 
-* **Front end**
+* **Project** Alle wiki pagina's aangescherpt of vanaf begin ingevuld. Enigst wiki page die ik nog moet doen is de pagina over mijn database. Dat is omdat ik daar nog niet ben aan gekomen.
+* **Back End** Kort onderzoek over mongodb.
+* **Front end** Heb mijn javascript, css en api progressive enhancement afgemaakt. Je krijgt nu feedback als je over alle form invoer tags heen klikt/focust (meer daarover in de wiki). En je kan nu met een knop je locatie automatisch laten invullen (meer daarover in de wiki)
 
 ## Week 5
 * **Project** 
