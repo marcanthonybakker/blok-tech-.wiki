@@ -1,8 +1,8 @@
 ## Peer review voor a1
-* Reviewer: **Koen Dekker**
-* Reviewee: **Marc Bakker**
-* Class: **Tech3**
-* Teacher: **Robert Spier**
+* Reviewer: Koen Dekker
+* Reviewee: Marc Bakker
+* Class: Tech3
+* Teacher: Robert Spier
 
 ## Checklist
 * Source code is available on GitHub: **Ja**
