@@ -69,3 +69,16 @@ _Marc gebruikt duidelijke code, als ik de code lees snap ik wat er gebeurt door 
 _Alles in zijn WIKI staat duidelijk uitgelegd en bij elke pagina staat een conclusie, pluspunten!_
 
 
+***
+
+
+## Wat heb ik aangepast na het ontvangen van mijn feedback?
+
+Ik heb na feedback van Koen gekregen te hebben, heb ik toch even mijn 404 beter uitgelegd. Doormiddel van de tekst verder te schrijven die je op de pagina ziet. Ook heb ik de de "Gebruik huidig locatie knop wat groter gemaakt.
+
+![Scherm­afbeelding 2023-05-23 om 12 18 22](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/4ac1900c-bb83-4b08-a909-f2d8ab7a5771)
+
+![Scherm­afbeelding 2023-05-23 om 09 36 58](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/9f14c7ad-f660-45ad-bd76-2665c255d8ca)
+
+
+
