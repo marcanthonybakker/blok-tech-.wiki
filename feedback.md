@@ -74,11 +74,15 @@ _Alles in zijn WIKI staat duidelijk uitgelegd en bij elke pagina staat een concl
 
 ## Wat heb ik aangepast na het ontvangen van mijn feedback?
 
-Ik heb na feedback van Koen gekregen te hebben, heb ik toch even mijn 404 beter uitgelegd. Doormiddel van de tekst verder te schrijven die je op de pagina ziet. Ook heb ik de de "Gebruik huidig locatie knop wat groter gemaakt.
+Ik heb na feedback van Koen gekregen te hebben, heb ik toch even mijn 404 beter uitgelegd. Doormiddel van de tekst verder te schrijven die je op de pagina ziet. Ook heb ik de de "Gebruik huidig locatie knop wat groter gemaakt. Dit zijn kleine veranderingen, maar toch even toe te passen.
 
-![Scherm­afbeelding 2023-05-23 om 12 18 22](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/4ac1900c-bb83-4b08-a909-f2d8ab7a5771)
+Voor             |  Na
+:-------------------------:|:-------------------------:
+![Scherm­afbeelding 2023-05-23 om 12 57 01](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/ccbfa592-8c7a-4b6a-a266-77f09c9385bb) |  ![Scherm­afbeelding 2023-05-23 om 12 18 22](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/4ac1900c-bb83-4b08-a909-f2d8ab7a5771)
 
-![Scherm­afbeelding 2023-05-23 om 09 36 58](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/9f14c7ad-f660-45ad-bd76-2665c255d8ca)
+Voor             |  Na
+:-------------------------:|:-------------------------:
+![Scherm­afbeelding 2023-05-20 om 11 00 59](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/0243793f-4c34-42c0-9cec-31d554b405f9) |  ![Scherm­afbeelding 2023-05-23 om 09 36 58](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/2d68c08f-d3d3-4c6e-b0c1-0c65a5680b8e)
 
 
 
