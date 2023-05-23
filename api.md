@@ -65,14 +65,9 @@ Je browser doet een aanvraag aan jouw systeem om hardware te gebruiken die jouw 
 
 ## Hoe werkt een third-party API, heb je authenticatie nodig om het te gebruiken
 **Reverse Geocoding API-call**
-Om deze third-party API te gebruiken van Geoapify moet je een account aanmaken op hun site. Dat moet je doen zodat je een authentication code kan krijgen van de site. Als je de API wilt aanroepen in jouw code heb je een URL API-verzoek nodig. Dat moet je doen omdat deze API niet ingebouwd is in jouw browser. De authentication code en URL API-verzoek ziet er zo uit:
+Om deze third-party API te gebruiken van Geoapify moet je een account aanmaken op hun site. Dat moet je doen zodat je een authentication code kan krijgen van de site. Als je de API wilt aanroepen in jouw code heb je een URL API-verzoek nodig. Dat moet je doen omdat deze API niet ingebouwd is in jouw browser.
 
-```javascript
-const apiKey = '15a0ff507ba54cdeaa2699add37a5999';
-
-const reverseGeocodingUrl = `https://api.geoapify.com/v1/geocode/reverse?lat=${latitude}&lon=${longitude}&apiKey=${apiKey}`;
-```
-![Scherm­afbeelding 2023-05-19 om 15 12 44](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/8a9d003d-646a-49f0-88a0-7673b08e9f78)
+![Scherm­afbeelding 2023-05-19 om 15 12 44](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/5117b0c7-2c38-429f-8c64-b1a43f4a7b2b)
 
 ## Conclusie
 **Wat heb ik gezien**
