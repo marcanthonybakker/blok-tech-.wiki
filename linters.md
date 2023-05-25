@@ -100,7 +100,7 @@ function onError(error) {
 Ik ben gewend aan camelCasing waarvan de het eerste woord van jouw function, variabele etc, begint met onderkast en elk daarop volgende woord wel begint met een hoofdletter. Dus bijvoorbeeld Api + Key wordt dan:
 
 ```javascript
-const apiKey = "15a0ff507ba54cdeaa2699add37a5999";
+const apiKey = "keycode";
 ```
 
 Voor de rest gebruik ik de extensie Prettier voor alle overige stijl regels binnen de code zelf. Dat is lekker simpel door af en toe alle code te formatten in de code editor.
