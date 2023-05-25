@@ -17,7 +17,7 @@ Je start met het invullen van de form met de volgende data: 1. Hobby 2. Plaats 3
 De form data wordt in MongoDB opgeslagen als tekst data. Omdat ik de afbeelding feature pas wil toevoegen als ik tijd over heb (waarschijnlijk niet) zal er niet echt iets op de server zelf toegevoegd worden vanaf de webbrowser door de gebruiker zelf. Verder gebeurt er niks ingewikkeld met de server. 
 
 ## Hoe heb je je routes gestructureerd (heb je MVC gebruikt)?
-Mijn routes zijn super straight forward. De standaard pagina die op localhost:3000/ staat verstuurd je naar het formulier pagina. /berichten brengt je naar de berichten pagina en als je een niet bestaande link intypt in de browser word je automatisch verstuurd naar de 404 pagina. 
+Mijn routes zijn super straight forward. De standaard pagina die op localhost:3000/ staat verstuurd je naar het formulier pagina. /berichten brengt je naar de berichten pagina en als je een niet bestaande link intypt in de browser word je automatisch verstuurd naar de 404 pagina. Zo ziet een vroege versie van dit soort code eruit. 
 
 ```javascript
 // Formulier pagina https link
