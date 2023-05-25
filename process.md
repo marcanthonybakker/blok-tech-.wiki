@@ -21,6 +21,6 @@
 * **Front end** Heb mijn javascript, css en api progressive enhancement afgemaakt. Je krijgt nu feedback als je over alle form invoer tags heen klikt/focust (meer daarover in de wiki). En je kan nu met een knop je locatie automatisch laten invullen (meer daarover in de wiki)
 
 ## Week 5
-* **Project** 
-* **Back End** 
-* **Front end**   
+* **Project** Wiki afgerond.
+* **Back End** Database geïmplementeerd.
+* **Front end** Progressive enhancement nagecheckt.
