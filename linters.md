@@ -1,7 +1,5 @@
 # Linters en formatters
 
-Write about how you implemented linters and how you researched them.
-
 Ik heb quick-lint-ejs gedownload als extensie op VScode. De research van de linter heb ik gedaan door op het detailsoverzicht door te lezen van quick-lint-ejs op de extensie pagina en door het te scannen van hun Github repository. 
 
 ## Welke linters heb ik onderzocht en waarom koos ik quick-lint-ejs specifiek?
