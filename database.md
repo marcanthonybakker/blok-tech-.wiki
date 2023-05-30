@@ -31,6 +31,8 @@ app.get('/berichten', (req, res) => {
 });
 ```
 
+
+
 ## Hoe ziet de documentstructuur eruit in MongoDB?
 Zie zin **Ik heb (..) mondeling heb.
 
