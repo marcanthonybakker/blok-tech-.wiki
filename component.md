@@ -24,11 +24,46 @@ Duidelijk form veld door tags fieldset en legend             |  Nog niet ingevul
 :-------------------------:|:-------------------------:
 ![Scherm­afbeelding 2023-05-31 om 09 38 20](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/ab0ec1a9-10ee-494c-9711-dace7af1b1cd) |  ![Scherm­afbeelding 2023-05-31 om 09 38 26](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/533610eb-c71c-4f0d-aada-f0357bc09a27)
 
-
-
-
-
+### Progressieve enhancement 2 | CONCEPT.
 De tweede progressieve enhancement die JS gebruikt is het automatisch invullen van jouw locatie met de "Gebruik huidige locatie" knop onder de plaats form. Dat doe ik met het browser Geolocation API en Reverse geocoding API van Geoapify, waar ik in het API research wiki page extensief over gehad heb. Deze functie is handig omdat ik mij zo kan voorstellen dat de gebruiker vaak zijn of haar eigen huis als locatie wil gebruiken om af te spreken.
+
+### Progressieve enhancement 2 | FALLBACK.
+**Javascript**
+Automatisch invullen van jouw eigen huidige locatie. doormiddel van een knop en twee API's. Het uitzetten van een waarschuwing wanneer de JS aanstaat. Uitleg onder het kopje CSS.
+
+```javascript
+// css fallback voor geolocation, stop met het hiden van een waarschuwing blok
+const jsCheck = 1;
+const geenGeolocatieWaarschuwing = document.querySelector("fieldset>section>p");
+const locatieKnopSelector = document.querySelector("fieldset>section>button");
+
+if (jsCheck == 1) {
+  geenGeolocatieWaarschuwing.classList.add("uit");
+  locatieKnopSelector.classList.remove("uit");
+}
+```
+
+```css
+.uit {
+  display: none;
+}
+
+fieldset>section>p {
+  margin-top: 0.5em;
+  font-size: 1.5em;
+  color: var(--red);
+}
+```
+
+**CSS**
+Als de JS uitvalt dan werken de API's natuurlijk niet meer. Dus ik heb ervoor besloten om waarschuwing en mogelijk oplossing tekst te verbergen als de JS aan staat. En dat die tekst aanstaat als de JS uit is. Ook heb ik ervoor besloten om het gebruik huidig locatie knop weg te  doen omdat die dan toch niet meer werkt als de JS niet aanstaat. Op dat moment staat hij toch in de weg. De CSS helpt daarmee door middel van de selectoren die bijvoorbeeld met display none delen onzichtbaar maken, of de rode kleur die de waarschuwing duidelijk maakt dat je moet opletten.
+
+![Scherm­afbeelding 2023-05-31 om 11 01 34](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/ec7181d4-a164-435b-9187-dd3f62c7709f)
+
+**HTML**
+Ook als de JS en de CSS uitvalt staat er inderdaad nog steeds een veld waar je jouw adres kan invullen. En de waarschuwingstekst staat er nog steeds. Zolang de server werkt, kan je nog steeds de data versturen naar de database.
+
+![Scherm­afbeelding 2023-05-31 om 11 47 36](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/9c8efa99-a3c9-43de-a269-0452ebe5342a)
 
 ## Welke client-side JavaScript gebruik je? Leg je code uit.
 Voor de hide submit button code maak ik veel gebruik van const, om html tags van het dom aan te roepen. Let omdat de data moet veranderbaar moet zijn, zoals van false naar true veranderen. Ook gebruik ik .addEventlistener focus. Omdat ik wil dat de gebruiker naast klikken, ook zijn toetsenbord kan gebruiken om de progressive enhancement af te laten gaan. Dat kan handig zijn voor senioren waarvan gewrichten niet zo goed meer werken. Verder maak ik ook gebruik van .classList.add om CSS classes toe te voegen zodat de randen van de form tags toegevoegd worden. Tot slot maak ik gebruik van .classList.remove om de submit button weg te halen. De eerste versie van de code ziet er zo uit.
@@ -108,12 +143,12 @@ Wat betreft het gebruik huidig locatie knop dat werkt met API's, daar heb ik al 
 * response.json, maakt een JSON-response van het Reverse geocoding API HTTP-verzoek./
 De eerste versie van de code ziet er zo uit.
 
+```javascript
 // Code voor geolocation API en reverse geocoding van Geoapify
-const apiKey = '15a0ff507ba54cdeaa2699add37a5999';
+const apiKey = 'apikey';
 const resultElement = document.getElementById('plaats');
 const getLocationBtn = document.getElementById('getLocationBtn');
 
-```javascript
 function getLocation() {
   if (navigator.geolocation) {
     navigator.geolocation.getCurrentPosition(onSuccess, onError);
@@ -161,9 +196,6 @@ function onError(error) {
 **Typografie en opmaak** Ik heb het font groter gemaakt zodat de senioren doelgroep de site makkelijker kan lezen. Ook de algemene opmaak helpt de gebruiker de site gebruiken. Denk bijvoorbeeld aan kleur contrast. Ook heb ik net genoeg afstand aan alle form delen gegeven om een beter overzicht te houden van het gehele invul form.
 
 **CSS animatie** Als je over de titel of op de form invoer elementen heen hovert dan krijg je een ander kleurtje. Dat geeft aan de gebruiker aan dat, dat element belangrijk is. Zodat zij niet vergeten om dat in te voeren.
-
-## Wat is het alternatief wanneer JavaScript niet wordt gebruikt?
-De manier hoe ik de HTML geschreven heb, zorgt ervoor dat het er overzichtelijk eruit ziet. En door de HTML tag toevoeging required, zorgt ervoor dat je het formulier niet kan versturen voordat je alle form tags hebt ingevuld. Maar de gebruik huidige locatie knop werkt natuurlijk niet zonder javascript.
 
 ## Hoe is de browserondersteuning? Werkt de functie in alle browsers?
 Tot zo ver heb de de site op de volgende browser geprobeerd. Je moet alleen op jouw computer locatie aanzetten. En misschien ook per browser.
