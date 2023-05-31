@@ -1,9 +1,32 @@
 ## Client-side Component
-Ik heb twee progressieve enhancements die JS gebruiken. De eerst zorgt ervoor dat je pas de submit button ziet wanneer je alle form velden hebt gefocust. Met het focussen van de form velden krijg je een groene lijn rondom het veld. Dit laat de gebruiker herinneren om alle velden in te vullen. Dat is handig vanwege het feit dat de doelgroep, senioren vergeetachtig kan zijn. Met de html tag toevoeging required zorg ik ervoor het formulier ook niet verstuurd wordt voordat alles is ingevuld. 
+### Progressieve enhancement 1 | CONCEPT.
+Ik heb twee progressieve enhancements die JS gebruiken. De eerst zorgt ervoor dat je pas de submit button ziet wanneer je alle form velden hebt gefocust. Met het focussen van de form velden krijg je een groene lijn rondom het veld. Dit laat de gebruiker herinneren om alle velden in te vullen. Dat is handig vanwege het feit dat de doelgroep, senioren vergeetachtig kan zijn. 
 
 Form niet ingevuld zonder submit button             |  Form submit zichtbaar maar niet compleet ingevuld
 :-------------------------:|:-------------------------:
 ![Scherm­afbeelding 2023-05-20 om 11 00 59](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/47a2575a-1d09-4556-be97-24aa1509bcc5) |  ![Scherm­afbeelding 2023-05-20 om 10 34 22](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/5c59b3a0-96a0-43c0-be12-938e51d018ac)
+
+### Progressieve enhancement 1 | FALLBACKS.
+**Javascript**
+Voegt een groene border rondom het element toe als je over een formulier tag focust, dat is dus click en/of tab voor omdat niet alle gebruikers kunnen makkelijk een muis bewegen, inclusief design dus. Ook heb ik een het een langzame en smooth groei animatie toegevoegd zodat de gebruiker niet schrikt van de plotselinge verandering. Ook zie je pas de submit knop als alle input velden tenminste 1 keer gefocust zijn geweest.
+
+![Scherm­afbeelding 2023-05-31 om 09 45 11](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/bbce5bb3-ad1b-46b2-873d-87582ddaa034)
+
+**CSS**
+Als de JS uitvalt heb ik nog styling die de gebruiker laat herinneren dat hij iets moet invullen. Als het persoon over een formulier tag heen hover of focust dan voegt het een blauwe border rondom het element toe om de gebruiker te laten herinneren om iets in te vullen. Nogmaals :hover en :focus voor inclusief design. Nogmaals een smooth transitie.
+
+![Scherm­afbeelding 2023-05-31 om 09 44 25](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/78c0c0fb-1232-4dca-a7af-eaa0c2380d98)
+
+**HTML**
+Ook als de JS en de CSS uitvalt heb ik een manier om de gebruiker te herinneren om wat in te vullen. Met de html tag toevoeging required zorg ik ervoor het formulier ook niet verstuurd wordt voordat alles is ingevuld. En deze melding laat hij zien op elke formulier invul tag. Dat wordt ook met een grafische melding te zien op je browser zelfs zonder CSS en JS. Door de fieldset tag krijg je een duidelijk randje rondom het formulier om duidelijk te maken dat alle input velden om hetzelfde formulier gaan. En de legend tag laat weten waar het formulier gaat.
+
+Duidelijk form veld door tags fieldset en legend             |  Nog niet ingevuld formulier deel melding
+:-------------------------:|:-------------------------:
+![Scherm­afbeelding 2023-05-31 om 09 38 20](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/ab0ec1a9-10ee-494c-9711-dace7af1b1cd) |  ![Scherm­afbeelding 2023-05-31 om 09 38 26](https://github.com/marcanthonybakker/blok-tech-/assets/118165939/533610eb-c71c-4f0d-aada-f0357bc09a27)
+
+
+
+
 
 De tweede progressieve enhancement die JS gebruikt is het automatisch invullen van jouw locatie met de "Gebruik huidige locatie" knop onder de plaats form. Dat doe ik met het browser Geolocation API en Reverse geocoding API van Geoapify, waar ik in het API research wiki page extensief over gehad heb. Deze functie is handig omdat ik mij zo kan voorstellen dat de gebruiker vaak zijn of haar eigen huis als locatie wil gebruiken om af te spreken.
 
