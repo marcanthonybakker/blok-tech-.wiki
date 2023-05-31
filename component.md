@@ -158,3 +158,6 @@ Ik heb twee progressive enhancements gemaakt. De eerste die de submit button pas
 
 **Wat neem ik mee**
 Ik vind het alleen nog te moeilijk om ervoor te zorgen dat de site kan checken of de data die je ingevuld hebt ook echt klopt bij de vorm. Als ik meer tijd had dan zou ik dat implementeren, maar voor nu ben ik tevreden.
+
+## Bronnen
+* Autoprefixer CSS online. (z.d.). Geraadpleegd op 31 mei 2023, van https://autoprefixer.github.io/
