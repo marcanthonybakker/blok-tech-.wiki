@@ -145,10 +145,10 @@ De manier hoe ik de HTML geschreven heb, zorgt ervoor dat het er overzichtelijk 
 ## Hoe is de browserondersteuning? Werkt de functie in alle browsers?
 Tot zo ver heb de de site op de volgende browser geprobeerd. Je moet alleen op jouw computer locatie aanzetten. En misschien ook per browser.
 Verder heb ik ook een prefixer over mijn CSS heen gegooid. Dit zorgt ervoor dat als sommige css features niet ondersteund zijn op bepaalde browsers, dat ze op een andere manier bijna het zelfde eruit zien.
-* Chrome, werkt ✅
-* Safari, werkt ✅
-* Firefox, werkt ✅
-* Opera, werkt ✅
+* ✅ Chrome, werkt 
+* ✅ Safari, werkt 
+* ✅ Firefox, werkt 
+* ✅ Opera, werkt 
 
 ## Conclusie
 **Wat heb ik gezien**
